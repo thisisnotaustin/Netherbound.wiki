@@ -26,7 +26,7 @@
 |Grindstone|1|Vanilla. Stone Slab is replaced with Quartz Slab.|
 |Magic Chamber|1|7 Blue Nether Bricks in the leggings shape + 1 Diamond in the center + 1 Iron Bars.|
 |Scaffolding|6|Vanilla. Bamboo is replaced with Sugarthorn.|
-|Skull Lantern|1|1 Skull Block right above 1 Torch.|
+|Skull Lantern|1|1 [Skull Block](https://github.com/thisisnotaustin/Netherbound/wiki/Skull-Block) right above 1 Torch.|
 |Stonecutter|1|Vanilla. Stone is replaced with Basalt.|
 |Warped Sign|3|Standard sign recipe shape with Warped Planks.|
 |Warped Wart Block|1|9 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart).|
