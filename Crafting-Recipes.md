@@ -1,5 +1,6 @@
-# Crafting Table
-## Building Blocks
+# Crafting
+## Crafting Table
+### Building Blocks
 |Result|Stack|Recipe Shape|
 |---|---|---|
 |Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
@@ -9,7 +10,7 @@
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
 |Soul Soil|6|4 Soul Sand in a 2x2 square.|
-## Decoration
+### Decoration
 |Result|Stack|Recipe Shape|
 |---|---|---|
 |Basalt Wall|6|Standard wall recipe shape with Basalt.|
@@ -24,7 +25,7 @@
 |Stonecutter|1|Vanilla. Stone is replaced with Basalt.|
 |Warped Sign|3|Standard sign recipe shape with Warped Planks.|
 |Warped Wart Block|1|9 Warped Wart.|
-## Redstone
+### Redstone
 |Result|Recipe Shape|
 |---|---|
 |Comparator|Vanilla. Stone is replaced with Basalt.|
@@ -37,7 +38,7 @@
 |Sticky Piston|Piston + Magma Cream. Shapeless.|
 |Stone Button|Vanilla. Stone is replaced with Basalt.|
 |Stone Pressure Plate|Vanilla. Stone is replaced with Basalt.|
-## Tools and Combat
+### Tools and Combat
 |Result|Recipe Shape|
 |---|---|
 |Stone Axe|Vanilla. Cobblestone is replaced with Basalt.|
@@ -45,7 +46,7 @@
 |Stone Pickaxe|Vanilla. Cobblestone is replaced with Basalt.|
 |Stone Shovel|Vanilla. Cobblestone is replaced with Basalt.|
 |Stone Sword|Vanilla. Cobblestone is replaced with Basalt.|
-## Food
+### Food
 |Result|Ingredients|
 |---|---|
 |Meat Stew|1 Bowl and 2 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi _or_ Meat Stew + Salted Cooked Porkchop _or_ Cooked Porkchop and Ghast Tear|
@@ -55,7 +56,7 @@
 |Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Ghast Tear.|
 |Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder.|
 |Syrup Bottle|Glass Bottle + Sugar + Ghast Tear + Nether Wart.|
-## Misc
+### Misc
 |Result|Stack|Ingredient|
 |---|---|---|
 |Black Dye|1|Charcoal|
@@ -69,8 +70,7 @@
 |Paper|1|3 Weeping Vines in a horizontal line.|
 |Red Dye|1|Red Mushroom|
 |Yellow Dye|1|Blaze Powder|
-
-# Stonecutter
+## Stonecutter
 |Result|Stack|Ingredient|
 |---|---|---|
 |Basalt Slab|2|Basalt|
@@ -78,8 +78,8 @@
 |Basalt Wall|1|Basalt|
 |Netherrack Slab|2|Netherrack|
 |Netherrack Stairs|1|Netherrack|
-
-# Furnace
+# Cooking
+## Furnace
 |Result|Ingredient|
 |---|---|
 |Blue Dye|Warped Wart Block|
@@ -87,20 +87,29 @@
 |Redstone|Nether Wart|
 |Salted Cooked Porkchop|Salted Porkchop|
 |Smooth Stone|Basalt|
-
-# Blast Furnace
+## Blast Furnace
 |Result|Ingredient|
 |---|---|
 |Iron Nugget|Slag|
-
-# Campfire
+## Campfire
 |Result|Ingredient|
 |---|---|
 |Jerky|Rotten Flesh _or_ Pig's Tail|
-
-# Magic Chamber
+## Magic Chamber
 |Result|Ingredient|
 |---|---|
 |Iron Nugget|Gold Nugget|
 |Peridot|Nether Quartz|
 |Warped Wart|Nether Wart|
+# Removed Recipes
+Despite the materials for these recipes still being available, the following recipes have been removed:
+* Beds
+* Clock
+* Concrete (all)
+* Concrete Powder (all)
+* Compass
+* Cartography Table
+* Glazed Terracotta (all)
+* Jukebox
+* Smoker
+* Terracotta (all)
