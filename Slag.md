@@ -1,4 +1,4 @@
-Slag is a block that is affected by gravity. It replaced Gravel.
+Slag is a block that is affected by gravity. It replaces Gravel.
 
 ### Obtaining
 * Naturally generates throughout the Nether.
