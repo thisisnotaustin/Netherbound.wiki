@@ -19,7 +19,7 @@
 * Books and Quills can now be crafted from 1 Book, 1 Feather, and 1 Black Dye.
 * Warped Wart has been added. It can be crafted from 1 Nether Wart and 1 Warped Roots. It has replaced Fermented Poison Spores as the replacement item for Fermented Spider Eye.
 * Crimson Spores have been added. They can be crafted from Crimson Fungi and can be planted on the sides of Crimson Stems, Stripped Crimson Stems, Nether Wart Blocks, and Shroomlights. After planting, they can be harvested for Crimson Fungi.
-* Sugarthorn has been added. It can be planted on Magma Blocks and grown identically to Bamboo.
+* Sugarthorn has been added. It can be planted on Magma Blocks and grown identically to Bamboo. It can be traded from Piglins.
 * Sugarthorn is now used to smelt Sugar instead of Weeping Vines.
 * Weeping Vines can be smelted into Ghast Tears.
 * Syrup Bottles have been added. They can be crafted from 1 Glass Bottle, 1 Sugar, 1 Ghast Tear, and 1 Nether Wart. They can be drank to restore hunger, cure poison, and gain saturation.
