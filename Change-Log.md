@@ -47,6 +47,7 @@
 * Hijacks have been added. They are spiders that spawn in Warped Forests on Warped Nylium. They're slow, but nearby players are inflicted with slowness and entities that get way too close are poisoned for 15 seconds! Wearing a helmet can protect you from the poison.
 * Hijacks drop String and Warped Fungi, making many string-based recipes available.
 * Every so often, if a Hijack is standing on top of Warped Nylium, it will create a Cobweb and convert the nylium into Netherrack.
+* Cockatrices have been added but do not yet spawn naturally. If tamed, they can be flown.
 ### Fixes
 * Enchanting Table GUI still showed an outline of Lapis Lazuli.
 * Recolored many overlooked wooden parts of block and item textures.
