@@ -1,0 +1,1 @@
+Crimson Spores are used to plant and grow Crimson Fungi. They are obtained by putting a Crimson Fungi in the crafting grid. Breaking Crimson Spores after they have been planted yield Crimson Fungi.
