@@ -6,7 +6,7 @@
 |Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
 |Basalt Slab|6|Standard slab recipe shape with Basalt.|
 |Basalt Stairs|4|Standard stairs recipe shape with Basalt.|
-|Blue Nether Bricks|1|2 Nether Brick Items+ 2 Warped Wart in a checkerboard pattern.|
+|Blue Nether Bricks|1|2 Nether Brick Items + 2 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart) in a checkerboard pattern.|
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
 |Block of Peridot|1|9 [Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot).|
@@ -73,6 +73,7 @@
 |[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|9|Block of Peridot|
 |Red Dye|1|Red Mushroom|
 |Yellow Dye|1|Blaze Powder|
+|[Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart)|1|1 Nether Wart + 1 Warped Roots.|
 ## Stonecutter
 |Result|Stack|Ingredient|
 |---|---|---|
@@ -103,7 +104,7 @@
 |---|---|
 |Iron Nugget|Gold Nugget|
 |[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|Nether Quartz|
-|Warped Wart|Nether Wart|
+|[Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart)|Nether Wart|
 # Removed Recipes
 Despite the materials for these recipes otherwise being available, the following vanilla recipes have been removed:
 * Beds
