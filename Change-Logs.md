@@ -8,6 +8,7 @@
 * Gravel has been changed to Slag.
 * Flint drop rate for Slag has been decreased relative to the Iron Nugget drop rate.
 * Ender Chests are now crafted from Chiseled Quartz Blocks instead of Obsidian.
+* Weeping Vines no longer smelt into Sugar.
 
 ## Additions
 ### Gameplay
