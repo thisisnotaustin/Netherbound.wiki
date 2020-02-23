@@ -1,0 +1,106 @@
+# Crafting Table
+## Building Blocks
+|Result|Stack|Recipe Shape|
+|---|---|---|
+|Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
+|Basalt Slab|6|Standard slab recipe shape with Basalt.|
+|Basalt Stairs|4|Standard stairs recipe shape with Basalt.|
+|Blue Nether Bricks|1|2 Nether Brick Items+ 2 Warped Wart in a checkerboard pattern.|
+|Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
+|Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
+|Soul Soil|6|4 Soul Sand in a 2x2 square.|
+## Decoration
+|Result|Stack|Recipe Shape|
+|---|---|---|
+|Basalt Wall|6|Standard wall recipe shape with Basalt.|
+|Brewing Stand|1|Vanilla. Cobblestone is replaced with Basalt.|
+|Campfire|1|Vanilla. logs are replaced with either stem or stripped stem.|
+|Crimson Sign|3|Standard sign recipe shape with Crimson Planks.|
+|Ender Chest|1|Vanilla. Obsidian is replaced with Chiseled Quartz Block.|
+|Flower Pot|1|Vanilla. Brick is replaced with Nether Brick.|
+|Grindstone|1|Vanilla. Stone Slab is replaced with Quartz Slab.|
+|Magic Chamber|1|7 Blue Nether Bricks in the leggings shape + 1 Diamond in the center + 1 Iron Bars.|
+|Scaffolding|6|Vanilla. Bamboo is replaced with Sugarthorn.|
+|Stonecutter|1|Vanilla. Stone is replaced with Basalt.|
+|Warped Sign|3|Standard sign recipe shape with Warped Planks.|
+|Warped Wart Block|1|9 Warped Wart.|
+## Redstone
+|Result|Recipe Shape|
+|---|---|
+|Comparator|Vanilla. Stone is replaced with Basalt.|
+|Dispenser|Vanilla. Cobblestone is replaced with Basalt.|
+|Dropper|Vanilla. Cobblestone is replaced with Basalt.|
+|Lever|Vanilla. Cobblestone is replaced with Basalt.|
+|Observer|Vanilla. Cobblestone is replaced with Basalt.|
+|Piston|Vanilla. Cobblestone is replaced with Basalt.|
+|Repeater|Vanilla. Stone is replaced with Basalt.|
+|Sticky Piston|Piston + Magma Cream. Shapeless.|
+|Stone Button|Vanilla. Stone is replaced with Basalt.|
+|Stone Pressure Plate|Vanilla. Stone is replaced with Basalt.|
+## Tools and Combat
+|Result|Recipe Shape|
+|---|---|
+|Stone Axe|Vanilla. Cobblestone is replaced with Basalt.|
+|Stone Hoe|Vanilla. Cobblestone is replaced with Basalt.|
+|Stone Pickaxe|Vanilla. Cobblestone is replaced with Basalt.|
+|Stone Shovel|Vanilla. Cobblestone is replaced with Basalt.|
+|Stone Sword|Vanilla. Cobblestone is replaced with Basalt.|
+## Food
+|Result|Ingredients|
+|---|---|
+|Meat Stew|1 Bowl and 2 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi _or_ Meat Stew + Salted Cooked Porkchop _or_ Cooked Porkchop and Ghast Tear|
+|Mushroom Stew|1 Bowl + 3 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi.|
+|Poison Spores|Warped Fungi|
+|Salted Cooked Porkchop|Cooked Porkchop + Ghast Tear.|
+|Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Ghast Tear.|
+|Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder.|
+|Syrup Bottle|Glass Bottle + Sugar + Ghast Tear + Nether Wart.|
+## Misc
+|Result|Stack|Ingredient|
+|---|---|---|
+|Black Dye|1|Charcoal|
+|Book & Quill|1|Vanilla. Ink Sac is replaced with Black Dye.|
+|Brown Dye|1|Brown Mushroom|
+|Gold Ingot|1|6 Gold Nuggets in two horizontal rows.|
+|Gold Nugget|6|Gold Ingot|
+|Green Dye|1|Magma Cream|
+|Iron Ingot|1|6 Iron Nuggets in two horizontal rows.|
+|Iron Nugget|6|Iron Ingot|
+|Paper|1|3 Weeping Vines in a horizontal line.|
+|Red Dye|1|Red Mushroom|
+|Yellow Dye|1|Blaze Powder|
+
+# Stonecutter
+|Result|Stack|Ingredient|
+|---|---|---|
+|Basalt Slab|2|Basalt|
+|Basalt Stairs|1|Basalt|
+|Basalt Wall|1|Basalt|
+|Netherrack Slab|2|Netherrack|
+|Netherrack Stairs|1|Netherrack|
+
+# Furnace
+|Result|Ingredient|
+|---|---|
+|Blue Dye|Warped Wart Block|
+|Charcoal|Either stem or stripped stem.|
+|Redstone|Nether Wart|
+|Salted Cooked Porkchop|Salted Porkchop|
+|Smooth Stone|Basalt|
+
+# Blast Furnace
+|Result|Ingredient|
+|---|---|
+|Iron Nugget|Slag|
+
+# Campfire
+|Result|Ingredient|
+|---|---|
+|Jerky|Rotten Flesh _or_ Pig's Tail|
+
+# Magic Chamber
+|Result|Ingredient|
+|---|---|
+|Iron Nugget|Gold Nugget|
+|Peridot|Nether Quartz|
+|Warped Wart|Nether Wart|
