@@ -94,7 +94,7 @@
 ## Blast Furnace
 |Result|Ingredient|
 |---|---|
-|Iron Nugget|Slag|
+|Iron Nugget|[Slag](https://github.com/thisisnotaustin/Netherbound/wiki/Slag)|
 ## Campfire
 |Result|Ingredient|
 |---|---|
@@ -109,11 +109,7 @@
 Despite the materials for these recipes otherwise being available, the following vanilla recipes have been removed:
 * Beds
 * Clock
-* Concrete (all)
-* Concrete Powder (all)
 * Compass
 * Cartography Table
-* Glazed Terracotta (all)
 * Jukebox
 * Smoker
-* Terracotta (all)
