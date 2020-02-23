@@ -6,7 +6,7 @@
 |Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
 |Basalt Slab|6|Standard slab recipe shape with Basalt.|
 |Basalt Stairs|4|Standard stairs recipe shape with Basalt.|
-|Blue Nether Bricks|1|2 Nether Brick Items + 2 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart) in a checkerboard pattern.|
+|[Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks)|1|2 Nether Brick Items + 2 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart) in a checkerboard pattern.|
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
 |Block of Peridot|1|9 [Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot).|
