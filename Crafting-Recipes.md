@@ -25,7 +25,7 @@
 |Scaffolding|6|Vanilla. Bamboo is replaced with Sugarthorn.|
 |Stonecutter|1|Vanilla. Stone is replaced with Basalt.|
 |Warped Sign|3|Standard sign recipe shape with Warped Planks.|
-|Warped Wart Block|1|9 Warped Wart.|
+|Warped Wart Block|1|9 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart).|
 ### Redstone
 |Result|Recipe Shape|
 |---|---|
