@@ -98,7 +98,7 @@
 ## Campfire
 |Result|Ingredient|
 |---|---|
-|Jerky|Rotten Flesh _or_ Pig's Tail|
+|(Jerky)[https://github.com/thisisnotaustin/Netherbound/wiki/Jerky]|Rotten Flesh _or_ Pig's Tail|
 ## Magic Chamber
 |Result|Ingredient|
 |---|---|
