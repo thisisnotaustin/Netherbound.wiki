@@ -102,7 +102,7 @@
 |Peridot|Nether Quartz|
 |Warped Wart|Nether Wart|
 # Removed Recipes
-Despite the materials for these recipes still being available, the following recipes have been removed:
+Despite the materials for these recipes otherwise being available, the following vanilla recipes have been removed:
 * Beds
 * Clock
 * Concrete (all)
