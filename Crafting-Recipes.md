@@ -63,6 +63,7 @@
 |Black Dye|1|Charcoal|
 |Book & Quill|1|Vanilla. Ink Sac is replaced with Black Dye.|
 |Brown Dye|1|Brown Mushroom|
+|[Crimson Spores](https://github.com/thisisnotaustin/Netherbound/wiki/Crimson-Spores)|1|Crimson Fungi|
 |Gold Ingot|1|6 Gold Nuggets in two horizontal rows.|
 |Gold Nugget|6|Gold Ingot|
 |Green Dye|1|Magma Cream|
