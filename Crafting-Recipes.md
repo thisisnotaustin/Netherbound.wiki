@@ -7,6 +7,8 @@
 |Basalt Slab|6|Standard slab recipe shape with Basalt.|
 |Basalt Stairs|4|Standard stairs recipe shape with Basalt.|
 |[Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks)|1|2 Nether Brick Items + 2 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart) in a checkerboard pattern.|
+|Blue Nether Brick Slab|6|Standard slab recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
+|Blue Nether Brick Stairs|4|Standard stairs recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
 |Block of Peridot|1|9 [Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot).|
@@ -15,6 +17,7 @@
 |Result|Stack|Recipe Shape|
 |---|---|---|
 |Basalt Wall|6|Standard wall recipe shape with Basalt.|
+|Blue Nether Brick Wall|4|Standard wall recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
 |Brewing Stand|1|Vanilla. Cobblestone is replaced with Basalt.|
 |Campfire|1|Vanilla. logs are replaced with either stem or stripped stem.|
 |Crimson Sign|3|Standard sign recipe shape with Crimson Planks.|
