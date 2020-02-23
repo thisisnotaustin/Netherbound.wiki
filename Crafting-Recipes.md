@@ -9,7 +9,7 @@
 |Blue Nether Bricks|1|2 Nether Brick Items+ 2 Warped Wart in a checkerboard pattern.|
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
-|Block of Peridot|1|9 Peridot.|
+|Block of Peridot|1|9 [Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot).|
 |Soul Soil|6|4 Soul Sand in a 2x2 square.|
 ### Decoration
 |Result|Stack|Recipe Shape|
@@ -69,7 +69,7 @@
 |Iron Ingot|1|6 Iron Nuggets in two horizontal rows.|
 |Iron Nugget|6|Iron Ingot|
 |Paper|1|3 Weeping Vines in a horizontal line.|
-|Peridot|9|Block of Peridot|
+|[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|9|Block of Peridot|
 |Red Dye|1|Red Mushroom|
 |Yellow Dye|1|Blaze Powder|
 ## Stonecutter
@@ -101,7 +101,7 @@
 |Result|Ingredient|
 |---|---|
 |Iron Nugget|Gold Nugget|
-|Peridot|Nether Quartz|
+|[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|Nether Quartz|
 |Warped Wart|Nether Wart|
 # Removed Recipes
 Despite the materials for these recipes otherwise being available, the following vanilla recipes have been removed:
