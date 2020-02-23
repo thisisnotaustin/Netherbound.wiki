@@ -1,1 +1,5 @@
-Crimson Spores are used to plant and grow Crimson Fungi. They are obtained by putting a Crimson Fungi in the crafting grid. Breaking Crimson Spores after they have been planted yield Crimson Fungi.
+### Obtaining
+* Crafted from Crimson Fungi.
+
+### Uses
+* Used to plant and grow fungi. Can be planted onto the sides of Crimson Stems, Stripped Crimson Stems, Nether Wart Blocks, and Shroomlights. Breaking the fungi after it has been planted yields Crimson Fungi.
