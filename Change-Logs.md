@@ -1,4 +1,4 @@
-# 1.2
+# 2.0
 ## Changes
 ### Gameplay
 * Piglin trades have been re-balanced.
