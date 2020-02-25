@@ -1,3 +1,19 @@
+# 3.0
+## Changes
+### Textures
+* Textures added for Note Block and Smithing Table.
+* Unique texture added for Crafting Table bottom, Bookshelf top and bottom, and Fletching Table bottom. The Oak Planks, Birch Planks, and Pumpkin side textures are no longer overwritten by the resource pack.
+* New left and right side textures added to the Skull Block and Skull Lantern.
+* Crafting Table, Bookshelf, Fletching Table, Skull Block, and Skull Lantern remodeled so as to not overwrite textures for blocks that aren't used.
+* Stone model no longer uses the Netherrack texture. Double Netherrack Slabs now use the Netherrack texture directly.
+* Cobblestone model no longer uses the Basalt texture. Double Basalt Slabs now use the Basalt texture directly.
+### Fixes
+* "Monsters Killed" advancement no longer requires killing mobs that cannot be accessed.
+
+## Additions
+### Blocks
+* Bone Fence added. Can be crafted from 6 Bones in a 3 x 2 section.
+
 # 2.0
 ## Changes
 ### Gameplay
@@ -9,6 +25,9 @@
 * Flint drop rate for Slag has been decreased relative to the Iron Nugget drop rate.
 * Ender Chests are now crafted from Chiseled Quartz Blocks instead of Obsidian.
 * Weeping Vines no longer smelt into Sugar.
+### Fixes
+* Enchanting Table GUI still showed an outline of Lapis Lazuli.
+* Recolored many overlooked wooden parts of block and item textures.
 
 ## Additions
 ### Gameplay
@@ -30,7 +49,7 @@
 * Spicy Meat Stew has been added. It can be crafted from Meat Stew and 1 Blaze Powder. It refills 8 hunger points and grants Fire Resistance for 30 seconds when consumed.
 ### Blocks
 * The expected recipes for Crimson and Warped Signs have been added.
-* Soul Soil can be crafted from 4 Soul Sand in a 2x2 square.
+* Soul Soil can be crafted from 4 Soul Sand in a 2 x 2 square.
 * Sticky Pistons can be crafted from 1 Piston and 1 Magma Cream.
 * Flower Pots can be crafted from Nether Brick.
 * Scaffolding can be crafted from 6 Sugarthorn and 1 String.
@@ -49,9 +68,6 @@
 * Hijacks drop String and Warped Fungi, making many string-based recipes available.
 * Every so often, if a Hijack is standing on top of Warped Nylium, it will create a Cobweb and convert the nylium into Netherrack.
 * Cockatrices have been added but do not yet spawn naturally. If tamed, they can be flown.
-### Fixes
-* Enchanting Table GUI still showed an outline of Lapis Lazuli.
-* Recolored many overlooked wooden parts of block and item textures.
 
 ***
 
@@ -89,9 +105,9 @@
 ### Items
 * Poison Spores can be crafted from Warped Fungi and are identical to Spider Eyes.​
 * Fermented Poison Spores can be crafted from Poison Spores, Sugar, and Brown Mushrooms and are identical to Fermented Spider Eyes.​
-* Salted Eyes of Ender can be crafted from a ghast tear and an eye of ender and are identical to golden carrots.​
-* Peridot can be smelted from nether quartz and is identical to lapis lazuli.​
-* Peridot can be crafted into and from peridot blocks.​
+* Salted Eyes of Ender can be crafted from a Ghast Tear and an Eye of Ender and are identical to Golden Carrots.​
+* Peridot can be smelted from Nether Quartz and is identical to Lapis Lazuli.​
+* Peridot can be crafted into and from Peridot Blocks.​
 * Pig's Tails drop somewhat rarely from Oiglins and are identical to Rabbits' Feet.​
 ## Removals
 * Clocks, Compasses, and Cartography Tables can no longer be crafted.
