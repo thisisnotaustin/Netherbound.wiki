@@ -1,19 +1,3 @@
-# 3.0
-## Changes
-### Textures
-* Textures added for Note Block and Smithing Table.
-* Unique texture added for Crafting Table bottom, Bookshelf top and bottom, and Fletching Table bottom. The Oak Planks, Birch Planks, and Pumpkin side textures are no longer overwritten by the resource pack.
-* New left and right side textures added to the Skull Block and Skull Lantern.
-* Crafting Table, Bookshelf, Fletching Table, Skull Block, and Skull Lantern remodeled so as to not overwrite textures for blocks that aren't used.
-* Stone model no longer uses the Netherrack texture. Double Netherrack Slabs now use the Netherrack texture directly.
-* Cobblestone model no longer uses the Basalt texture. Double Basalt Slabs now use the Basalt texture directly.
-### Fixes
-* "Monsters Killed" advancement no longer requires killing mobs that cannot be accessed.
-
-## Additions
-### Blocks
-* Bone Fence added. Can be crafted from 6 Bones in a 3 x 2 section.
-
 # 2.0
 ## Changes
 ### Gameplay
