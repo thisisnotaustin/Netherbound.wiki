@@ -92,6 +92,7 @@
 |---|---|
 |Blue Dye|Warped Wart Block|
 |Charcoal|Either stem or stripped stem.|
+|Glass|Soul Sand|
 |Redstone|Nether Wart|
 |Salted Cooked Porkchop|Salted Porkchop|
 |Smooth Stone|Basalt|
