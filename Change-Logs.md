@@ -1,3 +1,84 @@
+# 3.0
+## Changes
+### World Generation
+* Soul Sand Valley structures have been redesigned to be much larger.
+### Advancements
+* "Cover Me in Gold" advancement now branches from the "Recycling" advancement.
+* "Getting an Upgrade" advancement now requires an Iron Sword instead of a Stone Sword.
+* "Diamond!" advancement now branches from the "Getting an Upgrade" advancement.
+* "Scrap Metal" advancement now branches from the "Diamond!" advancement.
+* "Bullseye" advancement added from vanilla, still branching off of "Take Aim".
+### Items
+* Ghast Tear has been renamed to Tear.
+### Blocks
+* Crafting recipe for Scaffolding changed to require 3 Weeping Vines instead of 1 String.
+* Crimson Nylium and Warped Nylium drop Netherrack when broken but can still be harvested with Silk Touch.
+### Entities
+* Endermen only drop Diamonds if killed with a Gold, Iron, Diamond, or Netherite Sword.
+* Chance of getting Iron Nuggets from Piglin trades has been increased slightly, and the number of nuggets recieved has been increased.
+* Hijacks now drop more Warped Fungi.
+### Textures
+* Fishing Rod recolored to match other wooden tools.
+* Textures added for Note Block and Smithing Table.
+* Scaffolding retextured and remodeled to include Weeping Vines inside the block.
+* Unique texture added for Crafting Table bottom, Bookshelf top and bottom, and Fletching Table bottom. The Oak Planks, Birch Planks, and Pumpkin side textures are no longer overwritten by the resource pack.
+* New left and right side textures added to the Skull Block and Skull Lantern.
+* Crafting Table, Bookshelf, Fletching Table, Skull Block, and Skull Lantern remodeled so as to not overwrite textures for blocks that aren't used.
+* Stone model no longer uses the Netherrack texture. Double Netherrack Slabs now use the Netherrack texture directly.
+* Cobblestone model no longer uses the Basalt texture. Double Basalt Slabs now use the Basalt texture directly.
+* Iron Golem texture's vines recolored to be red, matching the Weeping Vines.
+* Slimeball and Slime Block textures recolor to be slightly bluer to match the Twisted Vines.
+* Piston and Sticky Piston textures recolored.
+### Fixes
+* Enchanting Table recipe fixed.
+* "Monster Hunter" and "Monsters Hunted" advancements fixed.
+* "Monsters Hunted" advancement no longer requires killing mobs that cannot be accessed.
+* "Hogtied" advancement fixed.
+* Fixed a typo in the "Scrap Metal" advancement
+* Endermen can pick up blocks successfully.
+* Hijacks drop items successfully.
+* Zombified Piglins drop items successfully.
+
+## Additions
+### Items
+* Green Dye can be crafted from Yellow Dye and Blue Dye.
+* Added Bucket of Magma which can be crafted from 1 Bucket and 8 Magma Blocks.
+* Buckets of Magma can be blasted into Buckets of Lava.
+### Blocks
+* Crimson Nylium and Warped Nylium can be crafted with 1 Netherrack and 1 Crimson Roots or Warped Roots on top.
+* Added Slate Netherrack and Slate Netherrack Bricks.
+* Added Slate Netherrack Slabs and Stairs and Slate Netherrack Brick Slabs, Stairs, and Walls.
+* Added Basalt Bricks and Chiseled Basalt Bricks.
+* Added Basalt Brick Slabs, Stairs, and Walls.
+* Bone Fence added. Can be crafted from 6 Bones in a 3 x 2 section.
+* Weeping Brambles and Twisted Brambles added. Can be crafted from 9 of their respective vines.
+* 9 Weeping Vines or Twisted Vines can be crafted from their respective Brambles block.
+* Target Blocks can be crafted from 1 Weeping Brambles or Twisted Brambles and 4 Redstone.
+* Weeping Brambles can be used to smelt, blast, or transmute 20 items.
+* Twisted Brambles can be smelted into Slimeballs.
+	* Slime Blocks, Leads, and Magma Cream are now craftable because of this.
+* Wasp Nest added. Can be crafted from 8 Cobwebs in a Chest pattern.
+* Meatloaf added. Can be crafted from 3 Weeping Vines, 3 edible mushrooms, 2 Salted Cooked Porkchops, and 1 Syrup Bottle. Can be placed and eaten like cake.
+* Charred Log, Ashen Planks, Ashen Slabs, and Ashen Stairs added but are unobtainable.
+* Charred Logs can be crafted into 4 Ashen Planks, which can be crafted into Stairs and Slabs as expected.
+* Can be obtained with the /give command by giving purpur blocks, pillars, slabs, or stairs.
+### Entities
+* Wasps added. They spawn in Warped Forests and become hostile when a player enters within 5 blocks of them. Wasps also do not die after they've stung a player.
+* Wasps don't become hostile if they have the Weakness effect.
+* Wasps can pollenate mushrooms, fungi, roots, Nether Sprouts, and Wither Roses, and can be breeded with all of the same blocks.
+* When a Wasp pollenates a block, it can create another of that block on nylium as it flies around. This does not work with Wither Roses.
+* Cockatrices can be bred with Twisted Brambles.
+
+## Removals
+### Advancements
+* "You Won't Be Needing That" advancement removed.
+* "Isn't It Iron Pick" advancement removed.
+### Blocks
+* Sticky Pistons are no longer crafted with Magma Cream
+* Green Dye is no longer crafted with Magma Cream
+
+***
+
 # 2.0
 ## Changes
 ### Gameplay
