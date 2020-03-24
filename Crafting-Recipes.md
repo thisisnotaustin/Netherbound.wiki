@@ -81,6 +81,7 @@
 |Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Tear. Shapeless.|
 |Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder. Shapeless.|
 |Syrup Bottle|Glass Bottle + Sugar + Ghast Tear + Nether Wart. Shapeless.|
+
 _* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushrooms._
 ### Misc
 |Result|Stack|Recipe|
