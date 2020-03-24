@@ -61,7 +61,7 @@
 |Sticky Piston|Piston + Magma Cream. Shapeless.|
 |Stone Button|Vanilla. Stone is replaced with Basalt.|
 |Stone Pressure Plate|Vanilla. Stone is replaced with Basalt.|
-|Target|1|1 Twisted Brambles or Weeping Brambles + 4 Redstone on all sides|
+|Target|1 Twisted Brambles or Weeping Brambles + 4 Redstone on all sides|
 ### Tools and Combat
 |Result|Recipe|
 |---|---|
@@ -106,11 +106,25 @@ _* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushroo
 ## Stonecutter
 |Result|Stack|Ingredient|
 |---|---|---|
+|Basalt Brick Slab|2|Basalt or Basalt Bricks|
+|Basalt Brick Stairs|1|Basalt or Basalt Bricks|
+|Basalt Brick Wall|1|Basalt or Basalt Bricks|
+|Basalt Bricks|1|Basalt|
 |Basalt Slab|2|Basalt|
 |Basalt Stairs|1|Basalt|
 |Basalt Wall|1|Basalt|
+|Blue Nether Brick Slab|2|Blue Nether Brick|
+|Blue Nether Brick Stairs|1|Blue Nether Brick|
+|Blue Nether Brick Wall|1|Blue Nether Brick|
+|Chiseled Basalt Brick|1|Basalt or Basalt Bricks|
 |Netherrack Slab|2|Netherrack|
 |Netherrack Stairs|1|Netherrack|
+|Slate Netherrack Brick Slab|2|Slate Netherrack or Slate Netherrack Bricks|
+|Slate Netherrack Brick Stairs|1|Slate Netherrack or Slate Netherrack Bricks|
+|Slate Netherrack Brick Wall|1|Slate Netherrack or Slate Netherrack Bricks|
+|Slate Netherrack Bricks|1|Slate Netherrack|
+|Slate Netherrack Slab|2|Slate Netherrack|
+|Slate Netherrack Stairs|1|Slate Netherrack|
 # Cooking
 ## Furnace
 |Result|Ingredient|
