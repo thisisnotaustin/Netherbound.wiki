@@ -1,4 +1,4 @@
-Blue Nether Bricks are a building block that can be crafted.
+Blue Nether Bricks are a decorative craftable building block.
 
 ### Obtaining
 * 2 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart) + 2 Nether Brick items in a checkerboard pattern.
