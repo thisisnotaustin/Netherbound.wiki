@@ -113,9 +113,9 @@ _* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushroo
 |Basalt Slab|2|Basalt|
 |Basalt Stairs|1|Basalt|
 |Basalt Wall|1|Basalt|
-|Blue Nether Brick Slab|2|Blue Nether Brick|
-|Blue Nether Brick Stairs|1|Blue Nether Brick|
-|Blue Nether Brick Wall|1|Blue Nether Brick|
+|Blue Nether Brick Slab|2|[Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks)|
+|Blue Nether Brick Stairs|1|[Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks)|
+|Blue Nether Brick Wall|1|[Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks)|
 |Chiseled Basalt Brick|1|Basalt or Basalt Bricks|
 |Netherrack Slab|2|Netherrack|
 |Netherrack Stairs|1|Netherrack|
