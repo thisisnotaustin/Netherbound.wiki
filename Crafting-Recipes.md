@@ -4,15 +4,29 @@
 |Result|Stack|Recipe Shape|
 |---|---|---|
 |Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
+|Basalt Brick Slab|6|Standard slab recipe shape with Basalt Bricks.|
+|Basalt Brick Stairs|4|Standard stairs recipe shape with Basalt Bricks.|
+|Basalt Bricks|4|4 Basalt in a 2x2 square.|
 |Basalt Slab|6|Standard slab recipe shape with Basalt.|
 |Basalt Stairs|4|Standard stairs recipe shape with Basalt.|
+|Block of Peridot|1|9 [Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot).|
 |[Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks)|1|2 Nether Brick Items + 2 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart) in a checkerboard pattern.|
 |Blue Nether Brick Slab|6|Standard slab recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
 |Blue Nether Brick Stairs|4|Standard stairs recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
+|Chiseled Basalt Bricks|1|2 Basalt Brick Slabs, one on top of the other.|
+|Crimson Nylium|1|Crimson Roots on top of Netherrack.|
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
-|Block of Peridot|1|9 [Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot).|
+|Slate Netherrack|1|4 Netherrack in a 2x2 square.|
+|Slate Netherrack Brick Slab|6|Standard slab recipe shape with Slate Netherrack Bricks.|
+|Slate Netherrack Brick Stairs|4|Standard stairs recipe shape with Slate Netherrack Bricks.|
+|Slate Netherrack Bricks|4|4 Slate Netherrack in a 2x2 square.|
+|Slate Netherrack Slab|6|Standard slab recipe shape with Slate Netherrack.|
+|Slate Netherrack Stairs|4|Standard stairs recipe shape with Slate Netherrack.|
 |Soul Soil|6|4 Soul Sand in a 2x2 square.|
+|Twisted Brambles|1|9 Twisted Vines.|
+|Warped Nylium|1|Warped Roots on top of Netherrack.|
+|Weeping Brambles|1|9 Weeping Vines.|
 ### Decoration
 |Result|Stack|Recipe Shape|
 |---|---|---|
