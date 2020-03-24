@@ -1,7 +1,7 @@
 # Crafting
 ## Crafting Table
 ### Building Blocks
-|Result|Stack|Recipe Shape|
+|Result|Stack|Recipe|
 |---|---|---|
 |Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
 |Basalt Brick Slab|6|Standard slab recipe shape with Basalt Bricks.|
@@ -28,24 +28,28 @@
 |Warped Nylium|1|Warped Roots on top of Netherrack.|
 |Weeping Brambles|1|9 Weeping Vines.|
 ### Decoration
-|Result|Stack|Recipe Shape|
+|Result|Stack|Recipe|
 |---|---|---|
+|Basalt Brick Wall|6|Standard wall recipe shape with Basalt Bricks.|
 |Basalt Wall|6|Standard wall recipe shape with Basalt.|
-|Blue Nether Brick Wall|4|Standard wall recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
+|Blue Nether Brick Wall|6|Standard wall recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
+|Bone Fence|3|6 Bones in a 3x2 rectangle.|
 |Brewing Stand|1|Vanilla. Cobblestone is replaced with Basalt.|
 |Campfire|1|Vanilla. logs are replaced with either stem or stripped stem.|
 |Crimson Sign|3|Standard sign recipe shape with Crimson Planks.|
 |Ender Chest|1|Vanilla. Obsidian is replaced with Chiseled Quartz Block.|
 |Flower Pot|1|Vanilla. Brick is replaced with Nether Brick.|
 |Grindstone|1|Vanilla. Stone Slab is replaced with Quartz Slab.|
-|Magic Chamber|1|7 Blue Nether Bricks in the leggings shape + 1 Diamond in the center + 1 Iron Bars.|
-|Scaffolding|6|Vanilla. Bamboo is replaced with Sugarthorn.|
+|Magic Chamber|1|7 Blue Nether Bricks in the standard leggings recipe shape + 1 Diamond in the center + 1 Iron Bars.|
+|Scaffolding|6|6 Sugarthorn in columns of 3 to the left and right + 3 Weeping Vines in the center.|
 |Skull Lantern|1|1 [Skull Block](https://github.com/thisisnotaustin/Netherbound/wiki/Skull-Block) right above 1 Torch.|
+|Slate Netherrack Brick Wall|6|Standard wall recipe shape with Slate Netherrack Bricks.|
 |Stonecutter|1|Vanilla. Stone is replaced with Basalt.|
 |Warped Sign|3|Standard sign recipe shape with Warped Planks.|
 |Warped Wart Block|1|9 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart).|
+|Wasp Nest|1|8 Cobwebs in a chest recipe shape.|
 ### Redstone
-|Result|Recipe Shape|
+|Result|Recipe|
 |---|---|
 |Comparator|Vanilla. Stone is replaced with Basalt.|
 |Dispenser|Vanilla. Cobblestone is replaced with Basalt.|
@@ -57,8 +61,9 @@
 |Sticky Piston|Piston + Magma Cream. Shapeless.|
 |Stone Button|Vanilla. Stone is replaced with Basalt.|
 |Stone Pressure Plate|Vanilla. Stone is replaced with Basalt.|
+|Target|1|1 Twisted Brambles or Weeping Brambles + 4 Redstone on all sides|
 ### Tools and Combat
-|Result|Recipe Shape|
+|Result|Recipe|
 |---|---|
 |Stone Axe|Vanilla. Cobblestone is replaced with Basalt.|
 |Stone Hoe|Vanilla. Cobblestone is replaced with Basalt.|
@@ -66,32 +71,36 @@
 |Stone Shovel|Vanilla. Cobblestone is replaced with Basalt.|
 |Stone Sword|Vanilla. Cobblestone is replaced with Basalt.|
 ### Food
-|Result|Ingredients|
+|Result|Recipe|
 |---|---|
-|Meat Stew|1 Bowl and 2 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi _or_ Meat Stew + Salted Cooked Porkchop _or_ Cooked Porkchop and Ghast Tear|
-|Mushroom Stew|1 Bowl + 3 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi.|
+|Meat Stew|1 Bowl and 2 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi _or_ Meat Stew + Salted Cooked Porkchop _or_ Cooked Porkchop and Tear. Shapeless.|
+|Meatloaf|1|3 Weeping Vines along the top + 3 edible mushrooms* in the middle row + 2 Cooked Porkchops or Salted Cooked Porkchops + 1 Syrup Bottle.|
+|Mushroom Stew|1 Bowl + 3 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi. Shapeless.|
 |Poison Spores|Warped Fungi|
-|Salted Cooked Porkchop|Cooked Porkchop + Ghast Tear.|
-|Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Ghast Tear.|
-|Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder.|
-|Syrup Bottle|Glass Bottle + Sugar + Ghast Tear + Nether Wart.|
+|Salted Cooked Porkchop|Cooked Porkchop + Tear. Shapeless.|
+|Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Tear. Shapeless.|
+|Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder. Shapeless.|
+|Syrup Bottle|Glass Bottle + Sugar + Ghast Tear + Nether Wart. Shapeless.|
 ### Misc
-|Result|Stack|Ingredient|
+|Result|Stack|Recipe|
 |---|---|---|
 |Black Dye|1|Charcoal|
 |Book & Quill|1|Vanilla. Ink Sac is replaced with Black Dye.|
 |Brown Dye|1|Brown Mushroom|
+|Bucket of Magma|1|8 Magma Blocks + 1 Bucket. Shapeless.|
 |[Crimson Spores](https://github.com/thisisnotaustin/Netherbound/wiki/Crimson-Spores)|1|Crimson Fungi|
-|Gold Ingot|1|6 Gold Nuggets in two horizontal rows.|
+|Gold Ingot|1|6 Gold Nuggets in a 3x2 rectangle.|
 |Gold Nugget|6|Gold Ingot|
-|Green Dye|1|Magma Cream|
-|Iron Ingot|1|6 Iron Nuggets in two horizontal rows.|
+|Green Dye|2|1 Blue Dye + 1 Yellow Dye.|
+|Iron Ingot|1|6 Iron Nuggets in a 3x2 rectangle.|
 |Iron Nugget|6|Iron Ingot|
 |Paper|1|3 Weeping Vines in a horizontal line.|
 |[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|9|Block of Peridot|
 |Red Dye|1|Red Mushroom|
+|Twisted Vines|9|Twisted Brambles|
 |Yellow Dye|1|Blaze Powder|
 |[Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart)|1|1 Nether Wart + 1 Warped Roots.|
+|Weeping Vines|9|Weeping Brambles|
 ## Stonecutter
 |Result|Stack|Ingredient|
 |---|---|---|
@@ -109,10 +118,13 @@
 |Glass|Soul Sand|
 |Redstone|Nether Wart|
 |Salted Cooked Porkchop|Salted Porkchop|
+|Slimeball|Twisted Brambles|
 |Smooth Stone|Basalt|
+|Tear|Weeping Vines|
 ## Blast Furnace
 |Result|Ingredient|
 |---|---|
+|Bucket of Lava|Bucket of Magma|
 |Iron Nugget|[Slag](https://github.com/thisisnotaustin/Netherbound/wiki/Slag)|
 ## Campfire
 |Result|Ingredient|
