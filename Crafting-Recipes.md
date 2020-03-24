@@ -73,14 +73,15 @@
 ### Food
 |Result|Recipe|
 |---|---|
-|Meat Stew|1 Bowl and 2 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi _or_ Meat Stew + Salted Cooked Porkchop _or_ Cooked Porkchop and Tear. Shapeless.|
-|Meatloaf|1|3 Weeping Vines along the top + 3 edible mushrooms* in the middle row + 2 Cooked Porkchops or Salted Cooked Porkchops + 1 Syrup Bottle.|
-|Mushroom Stew|1 Bowl + 3 of any combination of Red Mushrooms, Brown Mushrooms, and Crimson Fungi. Shapeless.|
+|Meat Stew|1 Bowl and 2 edible mushrooms* _or_ Meat Stew + Salted Cooked Porkchop _or_ Cooked Porkchop and Tear. Shapeless.|
+|Meatloaf|3 Weeping Vines along the top + 3 edible mushrooms* in the middle row + 2 Cooked Porkchops or Salted Cooked Porkchops + 1 Syrup Bottle.|
+|Mushroom Stew|1 Bowl + 3 edible mushrooms. Shapeless.|
 |Poison Spores|Warped Fungi|
 |Salted Cooked Porkchop|Cooked Porkchop + Tear. Shapeless.|
 |Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Tear. Shapeless.|
 |Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder. Shapeless.|
 |Syrup Bottle|Glass Bottle + Sugar + Ghast Tear + Nether Wart. Shapeless.|
+_* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushrooms._
 ### Misc
 |Result|Stack|Recipe|
 |---|---|---|
