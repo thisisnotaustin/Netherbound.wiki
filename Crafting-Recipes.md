@@ -157,5 +157,6 @@ Despite the materials for these recipes otherwise being available, the following
 * Beds
 * Clock
 * Compass
+* Composter
 * Cartography Table
 * Jukebox
