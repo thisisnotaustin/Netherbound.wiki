@@ -1,3 +1,25 @@
+#3.2
+##Changes
+###Gameplay
+* Respawning has been tweaked so that the player's spawnpoint is set
+* Using commands to go to the Overworld in Survival or Adventure mode does not automatically "respawn" you back to the Nether.
+* Respawning from a Respawn Anchor does not give the player Fire Resistance, Slow Falling, or Resistance V.
+* Attempting to go through a lit Nether Portal will deactivate the portal and damage the player.
+* The data pack will notify you upon joining a world if your resource pack is out of date.
+###Blocks
+* Not technically a change from 3.1, but Gold Ore still drops itself instead of Gold Nuggets.
+###Entities
+* Wasps despawn when there is no player within 64 blocks and they do not have a home Wasp Nest. This does not affect Wasps that are renamed despite Name Tags being unobtainable.
+* Hijacks do not create Cobwebs or particle effects unless there is a player within 16 blocks.
+###Textures
+* Tipped Arrows recolored to match Arrows.
+* Gold parts of Pistons changed back to iron.
+* Furnace recolored to match Basalt.
+* Pig's Tail has been retextured.
+* Salted Eye of Ender has been retextured.
+
+***
+
 # 3.0
 ## Changes
 ### World Generation
