@@ -136,7 +136,7 @@
 * Syrup Bottles have been added. They can be crafted from 1 Glass Bottle, 1 Sugar, 1 Ghast Tear, and 1 Nether Wart. They can be drank to restore hunger, cure poison, and gain saturation.
 * Salted Porkchops have been added. They can be crafted from 1 Raw Porkchop and 1 Ghast Tear and refill 1 extra hunger points from Raw Porkchops.
 * Cooked Salted Porkchops have been added. They can be crafted from 1 Cooked Porkchop and 1 Ghast Tear or smelted from Salted Porkchops. They refill 2 extra hunger points from Cooked Porkchops.
-* Meat Stew has been added. It can be crafted from any two of the edible mushrooms plus 1 Cooked Salted Porkchop and 1 Bowl. Meat Stew can be used instead of a Bowl and two mushrooms. 1 Cooked Porkchop and 1 Ghast Tear can be used instead of a Cooked Salted Porkchop. Blaze Powder can be added to this recipe to make Spicy Meat Stew. Meat Stew refills 14 hunger points and grants Regeneration for 15 seconds when consumed.
+* Meat Stew has been added. It can be crafted from any two of the edible mushrooms plus 1 Cooked Salted Porkchop and 1 Bowl. Mushroom Stew can be used instead of a Bowl and two mushrooms. 1 Cooked Porkchop and 1 Ghast Tear can be used instead of a Cooked Salted Porkchop. Blaze Powder can be added to this recipe to make Spicy Meat Stew. Meat Stew refills 14 hunger points and grants Regeneration for 15 seconds when consumed.
 * Spicy Meat Stew has been added. It can be crafted from Meat Stew and 1 Blaze Powder. It refills 8 hunger points and grants Fire Resistance for 30 seconds when consumed.
 ### Blocks
 * The expected recipes for Crimson and Warped Signs have been added.
