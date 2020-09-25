@@ -3,7 +3,6 @@
 ### Building Blocks
 |Result|Stack|Recipe|
 |---|---|---|
-|Basalt|4|2 Netherrack + 2 Soul Soil in a checkerboard pattern.|
 |Basalt Brick Slab|6|Standard slab recipe shape with Basalt Bricks.|
 |Basalt Brick Stairs|4|Standard stairs recipe shape with Basalt Bricks.|
 |Basalt Bricks|4|4 Basalt in a 2x2 square.|
@@ -17,6 +16,7 @@
 |Crimson Nylium|1|Crimson Roots on top of Netherrack.|
 |Netherrack Slab|6|Standard slab recipe shape with Netherrack.|
 |Netherrack Stairs|4|Standard stairs recipe shape with Netherrack.|
+|Paper Block|1|4 Paper Combs in a 2x2 square.|
 |Slate Netherrack|1|4 Netherrack in a 2x2 square.|
 |Slate Netherrack Brick Slab|6|Standard slab recipe shape with Slate Netherrack Bricks.|
 |Slate Netherrack Brick Stairs|4|Standard stairs recipe shape with Slate Netherrack Bricks.|
@@ -34,16 +34,18 @@
 |Basalt Wall|6|Standard wall recipe shape with Basalt.|
 |Blue Nether Brick Wall|6|Standard wall recipe shape with [Blue Nether Bricks](https://github.com/thisisnotaustin/Netherbound/wiki/Blue-Nether-Bricks).|
 |Bone Fence|3|6 Bones in a 3x2 rectangle.|
-|Brewing Stand|1|Vanilla. Cobblestone is replaced with Basalt.|
+|Brewing Stand|1|Vanilla. Cobblestone is replaced with Blackstone.|
 |Campfire|1|Vanilla. logs are replaced with either stem or stripped stem.|
 |Crimson Sign|3|Standard sign recipe shape with Crimson Planks.|
 |Ender Chest|1|Vanilla. Obsidian is replaced with Chiseled Quartz Block.|
 |Flower Pot|1|Vanilla. Brick is replaced with Nether Brick.|
 |Grindstone|1|Vanilla. Stone Slab is replaced with Quartz Slab.|
+|Lodestone|1|Vanilla. Chiseled Stone Bricks are replaced with Chiseled Basalt Bricks.|
 |Magic Chamber|1|7 Blue Nether Bricks in the standard leggings recipe shape + 1 Diamond in the center + 1 Iron Bars.|
 |Scaffolding|6|6 Sugarthorn in columns of 3 to the left and right + 3 Weeping Vines in the center.|
 |Skull Lantern|1|1 [Skull Block](https://github.com/thisisnotaustin/Netherbound/wiki/Skull-Block) right above 1 Torch.|
 |Slate Netherrack Brick Wall|6|Standard wall recipe shape with Slate Netherrack Bricks.|
+|Soul Fire Pit|3 Basalt Bricks in a bowl recipe shape + 1 Soul Sand or Soul Soil in the middle.|
 |Stonecutter|1|Vanilla. Stone is replaced with Basalt.|
 |Warped Sign|3|Standard sign recipe shape with Warped Planks.|
 |Warped Wart Block|1|9 [Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart).|
@@ -52,24 +54,23 @@
 |Result|Recipe|
 |---|---|
 |Comparator|Vanilla. Stone is replaced with Basalt.|
-|Dispenser|Vanilla. Cobblestone is replaced with Basalt.|
-|Dropper|Vanilla. Cobblestone is replaced with Basalt.|
-|Lever|Vanilla. Cobblestone is replaced with Basalt.|
-|Observer|Vanilla. Cobblestone is replaced with Basalt.|
-|Piston|Vanilla. Cobblestone is replaced with Basalt.|
+|Dispenser|Vanilla. Cobblestone is replaced with Blackstone.|
+|Dropper|Vanilla. Cobblestone is replaced with Blackstone.|
+|Lever|Vanilla. Cobblestone is replaced with Blackstone.|
+|Observer|Vanilla. Cobblestone is replaced with Blackstone.|
+|Piston|Vanilla. Cobblestone is replaced with Blackstone.|
 |Repeater|Vanilla. Stone is replaced with Basalt.|
-|Sticky Piston|Piston + Magma Cream. Shapeless.|
 |Stone Button|Vanilla. Stone is replaced with Basalt.|
 |Stone Pressure Plate|Vanilla. Stone is replaced with Basalt.|
 |Target|1 Twisted Brambles or Weeping Brambles + 4 Redstone on all sides|
+### Transportation
+|Result|Recipe|
+|---|---|
+|Saddle|5 Leather in a helmet recipe shape + 2 Iron Ingots in the bottom left and bottom right.|
 ### Tools and Combat
 |Result|Recipe|
 |---|---|
-|Stone Axe|Vanilla. Cobblestone is replaced with Basalt.|
-|Stone Hoe|Vanilla. Cobblestone is replaced with Basalt.|
-|Stone Pickaxe|Vanilla. Cobblestone is replaced with Basalt.|
-|Stone Shovel|Vanilla. Cobblestone is replaced with Basalt.|
-|Stone Sword|Vanilla. Cobblestone is replaced with Basalt.|
+|Pitchfork|1 Netherite Ingot in the center + 3 Blaze rods along the top + 1 Stick|
 ### Food
 |Result|Recipe|
 |---|---|
@@ -79,6 +80,7 @@
 |Poison Spores|Warped Fungi|
 |Salted Cooked Porkchop|Cooked Porkchop + Tear. Shapeless.|
 |Salted Eye of Ender|Eye of Ender _or_ Ender Pearl and Blaze Powder + Tear. Shapeless.|
+|Spicy Cockatrice Leg|Cockatrice Leg + Blaze Powder. Shapeless.|
 |Spicy Meat Stew|Any Meat Stew recipe _or_ Meat Stew + Blaze Powder. Shapeless.|
 |Syrup Bottle|Glass Bottle + Sugar + Tear + Nether Wart. Shapeless.|
 
@@ -99,9 +101,11 @@ _* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushroo
 |Paper|1|3 Weeping Vines in a horizontal line.|
 |[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|9|Block of Peridot|
 |Red Dye|1|Red Mushroom|
+|Totem of Undying|1|1 Nether Star surrounded by 8 Gold Ingots|
 |Twisted Vines|9|Twisted Brambles|
 |Yellow Dye|1|Blaze Powder|
 |[Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart)|1|1 Nether Wart + 1 Warped Roots.|
+|Water Bucket|1|1 Bucket + 3 Tears. Shapeless.|
 |Weeping Vines|9|Weeping Brambles|
 ## Stonecutter
 |Result|Stack|Ingredient|
@@ -130,13 +134,13 @@ _* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushroo
 |Result|Ingredient|
 |---|---|
 |Blue Dye|Warped Wart Block|
-|Charcoal|Either stem or stripped stem.|
+|Charcoal|Either stem or either stripped stem.|
 |Glass|Soul Sand|
 |Redstone|Nether Wart|
-|Salted Cooked Porkchop|Salted Porkchop|
+|[Salted Cooked Porkchop](https://github.com/thisisnotaustin/Netherbound/wiki/Salted-Cooked-Porkchop)|Salted Porkchop|
 |Slimeball|Twisted Brambles|
 |Smooth Stone|Basalt|
-|Tear|Weeping Vines|
+|Tear|Weeping Brambles|
 ## Blast Furnace
 |Result|Ingredient|
 |---|---|
@@ -149,14 +153,14 @@ _* Red Mushroom, Brown Mushroom, and Crimson Fungi are considered edible mushroo
 ## Magic Chamber
 |Result|Ingredient|
 |---|---|
+|Blackstone|Basalt|
+|Gunpowder|Redstone|
 |Iron Nugget|Gold Nugget|
 |[Peridot](https://github.com/thisisnotaustin/Netherbound/wiki/Peridot)|Nether Quartz|
+|[Permafrost](https://github.com/thisisnotaustin/Netherbound/wiki/Permafrost)|Magma Block|
 |[Warped Wart](https://github.com/thisisnotaustin/Netherbound/wiki/Warped-Wart)|Nether Wart|
 # Removed Recipes
 Despite the materials for these recipes otherwise being available, the following vanilla recipes have been removed:
 * Beds
 * Clock
-* Compass
-* Composter
 * Cartography Table
-* Jukebox
