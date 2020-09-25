@@ -95,7 +95,8 @@
 * Lodestone recipe added using 8 Chiseled Basalt Bricks and a Netherite Ingot.
 * Lodestone has been retextured to resemble Basalt.
 * Added Soul Fire Pit, a decorative block that Soul Fire can be lit on. Crafted with 3 Basalt Bricks and either 1 Soul Soil or 1 Soul Sand.
-* Permafrost can be transmuted from a Water Bucket and can be used to turn flowing Lava into Basalt.
+* Permafrost can be transmuted from Magma Blocks and can be used to turn flowing Lava into Basalt.
+* Blackstone can be transmuted from Basalt.
 * Added Paper Block, a decorative block that can be crafted from 4 Paper Combs.
 
 ### Entities
